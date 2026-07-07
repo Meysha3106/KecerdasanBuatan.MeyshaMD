@@ -1,0 +1,14 @@
+C:\TugasGameAI\TreasureEscape\bin\Debug\net10.0\TreasureEscape.exe
+C:\TugasGameAI\TreasureEscape\bin\Debug\net10.0\TreasureEscape.deps.json
+C:\TugasGameAI\TreasureEscape\bin\Debug\net10.0\TreasureEscape.runtimeconfig.json
+C:\TugasGameAI\TreasureEscape\bin\Debug\net10.0\TreasureEscape.dll
+C:\TugasGameAI\TreasureEscape\bin\Debug\net10.0\TreasureEscape.pdb
+C:\TugasGameAI\TreasureEscape\obj\Debug\net10.0\TreasureEscape.GeneratedMSBuildEditorConfig.editorconfig
+C:\TugasGameAI\TreasureEscape\obj\Debug\net10.0\TreasureEscape.AssemblyInfoInputs.cache
+C:\TugasGameAI\TreasureEscape\obj\Debug\net10.0\TreasureEscape.AssemblyInfo.cs
+C:\TugasGameAI\TreasureEscape\obj\Debug\net10.0\TreasureEscape.csproj.CoreCompileInputs.cache
+C:\TugasGameAI\TreasureEscape\obj\Debug\net10.0\TreasureEscape.dll
+C:\TugasGameAI\TreasureEscape\obj\Debug\net10.0\refint\TreasureEscape.dll
+C:\TugasGameAI\TreasureEscape\obj\Debug\net10.0\TreasureEscape.pdb
+C:\TugasGameAI\TreasureEscape\obj\Debug\net10.0\TreasureEscape.genruntimeconfig.cache
+C:\TugasGameAI\TreasureEscape\obj\Debug\net10.0\ref\TreasureEscape.dll
